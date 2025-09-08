@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Gesture Image Controller</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <h1>Gesture Image Controller</h1>
+  <div class="video-container">
+    <img src="{{ url_for('video_feed') }}" alt="Gesture Stream">
+  </div>
+</body>
+</html>
